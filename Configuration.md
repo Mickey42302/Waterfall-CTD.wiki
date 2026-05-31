@@ -1,4 +1,4 @@
-Waterfall-CTD provides settings which can be configured using the "`waterfall.yml`" file.
+Waterfall-CTD provides additional settings which can be configured using the "`waterfall.yml`" file.
 
 **Boolean:**
 
