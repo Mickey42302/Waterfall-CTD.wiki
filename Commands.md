@@ -6,13 +6,21 @@ This page provides a list of commands that are built into Waterfall-CTD. Some ar
 
 /end: Shuts down the proxy.
 
+/ghelp: Shows a list of command you have access to.
+
 /greload: Reloads the proxy.
 
-_Note: The "/greload" command is deprecated. It is recommended that you restart your proxy instead of using this tool._
+_Warning: The "/greload" command is deprecated. It is recommended that you restart your proxy instead of using this tool._
+
+/gsudo: Execute a command as another player.
 
 /ip: Shows a player's IP address.
 
 /perms: Shows the permission nodes and groups that are assigned to you.
+
+/waterfall:callback: Trigger a ClickEvent callback.
+
+_Note: This is only for internal use._
 
 **Modules:**
 
@@ -23,6 +31,8 @@ _Note: The "/greload" command is deprecated. It is recommended that you restart 
 /find: Locates a player if they are logged in to your network.
 
 /gkick: Kicks a player from your network.
+
+/gkickall: Kicks all players from your proxy or the specified server.
 
 /glist: Lists all players that are logged in to your network.
 
