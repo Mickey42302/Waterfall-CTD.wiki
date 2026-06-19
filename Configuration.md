@@ -12,6 +12,10 @@ Waterfall-CTD provides additional settings which can be configured using the "`w
 
 `disable_entity_metadata_rewrite` (default: false): This setting disables entity metadata rewriting in favor of sending a join packet to the client. It offers a more robust solution for modded environments but can cause plugins to break.
 
+`callback_permission` (default: false): Sets whether the "waterfall.command.callback" permission can be used to control access to "/waterfall:callback".
+
+`callback_output` (default: false): Sets whether the "waterfall.command.callback.output" permission can be used for troubleshooting "/waterfall:callback".
+
 **Numerical:**
 
 `throttling` (default: 1000): How often tab-complete packets can be sent in milliseconds.
