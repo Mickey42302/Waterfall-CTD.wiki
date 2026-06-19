@@ -1,6 +1,6 @@
 This page provides the permission nodes used by Waterfall-CTD. Unlike BungeeCord, a permission node is included for the "/bungee" command. This provides better security, as regular players will not be able to use the command and see the version you have installed.
 
-**Permissions:**
+**Commands:**
 
 /alert: bungeecord.command.alert
 
@@ -35,6 +35,10 @@ This page provides the permission nodes used by Waterfall-CTD. Unlike BungeeCord
 /waterfall:callback: waterfall.command.callback
 
 _Warning: Removing the permission node for "/waterfall:callback" can cause things to break. Do not change who it is assigned to unless you know what you're doing!_
+
+**Other:**
+
+waterfall.command.callback.output: See output messages when "/waterfall:callback" is executed.
 
 **Groups:**
 
