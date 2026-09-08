@@ -34,7 +34,7 @@ This page provides the permission nodes used by Waterfall-CTD. Unlike BungeeCord
 
 /waterfall:callback: waterfall.command.callback
 
-_Warning: Removing the permission node for "/waterfall:callback" can cause things to break. Do not change who it is assigned to unless you know what you're doing!_
+_Note: The permission node for "/waterfall:callback" is disabled by default, as denying access to the command can cause things to break. Do not enable the permission node or change who it is assigned to unless you know what you're doing!_
 
 **Other:**
 
@@ -42,6 +42,8 @@ waterfall.command.callback.output: See output messages when "/waterfall:callback
 
 **Groups:**
 
-By default, regular players only have access to the "/server" command, the "/ghelp" command, and the "/waterfall:callback" command. The "/server" command allows players to travel between the servers specified in your proxy's configuration, while "/ghelp" allows players to see what commands they have access to. The "/waterfall:callback" command is used internally by Waterfall-CTD.
+By default, regular players only have access to the "/server" command, the "/ghelp" command, and the "/waterfall:callback" command. The "/server" command allows players to travel between the servers specified in your proxy's configuration, while "/ghelp" allows players to see what commands they have access to. The "/waterfall:callback" command is used internally by Waterfall-CTD and plugins.
 
-The rest of the permission nodes are reserved for the "admin" group. The only exception is "waterfall.command.callback.output", as it is intended to be used for troubleshooting (not to be confused with "waterfall.command.callback"). By default, it is not granted to anyone.
+The permission nodes for the rest of the commands are reserved for the "admin" group. The only exception is the "bungeecord.command.reload" permission, as the command is deprecated and will be removed in a future release.
+
+The "waterfall.command.callback.output" permission is also not granted to anyone by default, as it is intended to be used for troubleshooting. If you need to see output for "/waterfall:callback", simply enable the feature in the configuration file and grant yourself the "waterfall.command.callback.output" permission node.
