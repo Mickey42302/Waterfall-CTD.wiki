@@ -10,7 +10,7 @@ This page provides a list of commands that are built into Waterfall-CTD. Some ar
 
 /greload: Reloads the proxy.
 
-_Warning: The "/greload" command is deprecated. It is recommended that you restart your proxy instead of using this tool._
+_Warning: The "/greload" command is deprecated and will be removed in a future release. It is recommended that you restart your proxy instead of using this tool._
 
 /gsudo: Execute a command as another player.
 
