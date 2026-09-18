@@ -6,7 +6,7 @@ This page provides a list of commands that are built into Waterfall-CTD. Some ar
 
 /end: Shuts down the proxy.
 
-/ghelp: Shows a list of command you have access to.
+/ghelp: Shows a list of commands you have access to.
 
 /greload: Reloads the proxy.
 
