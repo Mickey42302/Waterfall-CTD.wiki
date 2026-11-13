@@ -28,6 +28,8 @@ This page provides the permission nodes used by Waterfall-CTD. Unlike BungeeCord
 
 /greload: bungeecord.command.reload
 
+_Note: The permission node for "/greload" only works in older versions of Waterfall-CTD. The "/greload" command has been removed since it is very unstable and known to cause a whole array of issues (such as memory leaks)._
+
 /gsudo: waterfall.command.sudo
 
 /perms: bungeecord.command.perms
@@ -48,6 +50,6 @@ waterfall.command.callback.output: See output messages when "/waterfall:callback
 
 By default, regular players only have access to the "/server" command, the "/ghelp" command, and the "/waterfall:callback" command. The "/server" command allows players to travel between the servers specified in your proxy's configuration, while "/ghelp" allows players to see what commands they have access to. The "/waterfall:callback" command is used internally by Waterfall-CTD and plugins.
 
-The permission nodes for the rest of the commands are reserved for the "admin" group. The only exception is the "bungeecord.command.reload" permission, as the "/greload" command is deprecated and will be removed in a future release.
+The permission nodes for the rest of the commands are reserved for the "admin" group.
 
-The "waterfall.command.callback.output" permission is also not granted to anyone by default, as it is intended to be used for troubleshooting. If you need to see output for "/waterfall:callback", simply enable the feature in the configuration file and grant yourself the "waterfall.command.callback.output" permission node.
+The "waterfall.command.callback.output" permission is not granted to anyone by default, as it is intended to be used for troubleshooting. If you need to see output for "/waterfall:callback", simply enable the feature in the configuration file and grant yourself the "waterfall.command.callback.output" permission node.
