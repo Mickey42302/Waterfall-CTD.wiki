@@ -22,6 +22,10 @@ This page provides the permission nodes used by Waterfall-CTD. Unlike BungeeCord
 
 /glist: bungeecord.command.list
 
+/gping: waterfall.command.ping
+
+/gplugins: waterfall.command.plugins
+
 /greload: bungeecord.command.reload
 
 /gsudo: waterfall.command.sudo
