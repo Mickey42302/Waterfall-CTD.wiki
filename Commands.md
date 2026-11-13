@@ -14,10 +14,6 @@ _Aliases: /waterfall_
 
 /gplugins: Show a list of plugins/modules you have installed.
 
-/greload: Reloads the proxy.
-
-_Warning: The "/greload" command is deprecated and will be removed in a future release. It is recommended that you restart your proxy instead of using this tool._
-
 /gsudo: Execute a command as another player.
 
 /ip: Shows a player's IP address.
@@ -45,3 +41,7 @@ _Note: This is only for internal use._
 /send: Sends a player to the specified server.
 
 /server: Allows a player to travel between servers specified in your proxy's configuration.
+
+**Removed:**
+
+/greload: Reloads the proxy.
