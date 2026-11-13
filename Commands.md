@@ -4,9 +4,15 @@ This page provides a list of commands that are built into Waterfall-CTD. Some ar
 
 /bungee: Shows the version of Waterfall-CTD that is installed.
 
+_Aliases: /waterfall_
+
 /end: Shuts down the proxy.
 
 /ghelp: Shows a list of commands you have access to.
+
+/gping: Show a player's ping.
+
+/gplugins: Show a list of plugins/modules you have installed.
 
 /greload: Reloads the proxy.
 
